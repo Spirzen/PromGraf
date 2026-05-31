@@ -1,1 +1,20 @@
+# Downloaded binaries (windows_exporter)
 tools/
+
+# Local deployment notes (machine-specific paths and logs)
+DEPLOYMENT.md
+*.local.md
+notes/
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+docker-compose.override.yml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
